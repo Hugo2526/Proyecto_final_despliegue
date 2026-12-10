@@ -1,0 +1,8 @@
+{
+  "name": "decide-por-mi",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}

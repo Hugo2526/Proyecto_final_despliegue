@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f3ff">
+    <title>Decide por mí</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="script.js"></script>
+  </head>
+  <body>
+    <main class="app">
+      <section class="card" aria-labelledby="page-title">
+        <p class="eyebrow">Una pequeña ayuda para decidir</p>
+        <h1 id="page-title">Decide por mí</h1>
+        <p class="intro">Escribe tus opciones, una por línea, y deja que el azar elija.</p>
+
+        <form id="choice-form">
+          <label for="choices">Tus opciones</label>
+          <textarea
+            id="choices"
+            name="choices"
+            rows="7"
+            placeholder="Por ejemplo:&#10;Pizza&#10;Tacos&#10;Ensalada"
+            required
+          ></textarea>
+          <p class="hint">Añade al menos dos opciones. Las líneas vacías se ignoran.</p>
+          <button type="submit">Elegir al azar</button>
+        </form>
+
+        <div class="result" aria-live="polite" aria-atomic="true">
+          <p id="status" class="status">Tu elección aparecerá aquí.</p>
+          <p id="winner" class="winner"></p>
+        </div>
+      </section>
+      <footer>Todo ocurre en tu navegador; tus opciones no se envían a ningún sitio.</footer>
+    </main>
+  </body>
+</html>
