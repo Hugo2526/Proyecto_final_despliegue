@@ -3,6 +3,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "docs": "jsdoc choice.js README.md -d docs-api"
+  },
+  "devDependencies": {
+    "jsdoc": "^4.0.5"
   }
 }

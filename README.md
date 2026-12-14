@@ -41,3 +41,14 @@ npm test
 ```
 
 No es necesario instalar dependencias de npm.
+
+## Documentación
+
+Para generar la documentación HTML:
+
+```bash
+npm ci
+npm run docs
+```
+
+Abrir `docs-api/index.html` en el navegador.
