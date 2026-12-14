@@ -10,5 +10,5 @@ export function chooseRandomChoice(choices, random = Math.random) {
     throw new RangeError("Se necesitan al menos dos opciones.");
   }
 
-  return choices[Math.ceil(random() * choices.length)];
+  return choices[Math.floor(random() * choices.length)];
 }
